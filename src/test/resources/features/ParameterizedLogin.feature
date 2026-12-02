@@ -18,3 +18,4 @@ Feature: Parameterized Login Functionality
     When the user enters username "wrongUser" and password "Password123"
     And the user submits the login form
     Then the user should see the invalid username message
+
